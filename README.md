@@ -55,12 +55,13 @@ With a foundation in **.NET / ASP.NET Core** and hands-on experience in **Machin
 </td>
 <td valign="top" width="50%">
 
-**🧬 Data Science & Machine Learning**
+**🧬 AI, LLMs & Data Science**
+- Large Language Models (LLMs), RAG & GraphRAG
+- Prompt Engineering, Document AI, OCR
+- NLP, Transformers, Deep Neural Networks
 - Python (NumPy, Pandas, Matplotlib)
 - TensorFlow, Keras, Scikit-Learn
-- Deep Neural Networks
 - YOLO v3 Object Detection
-- Model building & evaluation
 
 </td>
 </tr>
@@ -100,6 +101,9 @@ With a foundation in **.NET / ASP.NET Core** and hands-on experience in **Machin
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![LLMs](https://img.shields.io/badge/-LLMs-412991?style=flat-square&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/-RAG_%2F_GraphRAG-412991?style=flat-square&logo=openai&logoColor=white)
+![NLP](https://img.shields.io/badge/-NLP_%2F_Transformers-412991?style=flat-square&logo=openai&logoColor=white)
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
@@ -136,6 +140,16 @@ Data Layer           (EF Core / Dapper / SQL Server / External APIs)
 ### 🚀 Featured Projects
 
 <table>
+<tr>
+<td valign="top" colspan="2">
+
+**🩺 MedFix — Medical Equipment Troubleshooting Assistant** *(Advanced AI Bootcamp Capstone)*
+`GraphRAG` `RAG` `OCR` `Document AI` `Knowledge Graphs`
+
+Built a GraphRAG-based troubleshooting assistant for medical equipment service manuals. Designed a document processing pipeline that extracts knowledge from text, scanned documents, and troubleshooting flowcharts using OCR, layout analysis, RAG, and graph-based knowledge representation — letting technicians retrieve diagnostic checks, causes, and corrective actions via natural-language queries.
+
+</td>
+</tr>
 <tr>
 <td valign="top" width="50%">
 
@@ -202,6 +216,8 @@ Autonomous rocker-bogie robot combining embedded systems and real-time object de
 ### 🎓 Background
 
 - 🎓 Bachelor of Computer Engineering — Air University, Islamabad (2023)
+- 🤖 Advanced AI Bootcamp — GIKI x SkyLabs AI, Ghulam Ishaq Khan Institute (2026)
+  — Intensive program covering ML, Deep Learning, NLP, Transformers, LLMs, and RAG, capped by the MedFix capstone project
 - 📜 Machine Learning Specialization — DeepLearning.AI & Coursera
 - 📜 Deep Learning Specialization — DeepLearning.AI
 - 📜 IBM Data Analyst Specialization — DeepLearning.AI
